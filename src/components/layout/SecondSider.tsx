@@ -6,6 +6,7 @@ import {adminPaths} from '../../routes/admin.routes';
 import {facultyPaths} from '../../routes/faculty.routes';
 import {useLocation} from 'react-router-dom';
 import {USER_ROLES} from '../../types';
+import logo from '../../assets/um-logo.png';
 
 const SecondSider = () => {
   const user = useAppSelector((state) => state.auth.user);
@@ -33,6 +34,7 @@ const SecondSider = () => {
   return (
     <>
       <div className="flex items-center justify-center h-16 border-b-2 border-gray-400 border-dashed">
+        <img src={logo} alt="logo-um" className="h-16 w-16 w-fit" />
         <h1 className="text-xl font-bold text-gray-900">Meridian University</h1>
       </div>
 
